@@ -20,8 +20,48 @@ const cursos = cursoDestacado ? [cursoDestacado] : [];
 
     <div id="hero-slider" class="relative z-10 max-w-7xl mx-auto w-full grid" data-active="0">
 
-      <!-- SLIDE 1 -->
+      <!-- SLIDE 1 · PREVENTA DISEÑO DE SONRISA DIGITAL 2027 -->
       <div class="hero-slide col-start-1 row-start-1 grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-16 items-center transition-opacity duration-700" data-slide="0">
+        <div>
+          <span class="inline-flex items-center gap-2 bg-secondary text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Preventa 2027 · 2ª versión
+          </span>
+          <p class="text-sm font-bold tracking-[0.25em] uppercase text-[#7CCBFF] mb-3">Curso Avanzado</p>
+          <h2 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold leading-[1.1] tracking-tight mb-5">
+            Diseño de Sonrisa <span class="bg-gradient-to-r from-[#7CCBFF] to-secondary bg-clip-text text-transparent">Digital</span>
+          </h2>
+          <p class="text-lg sm:text-xl text-blue-100/90 mb-6 leading-relaxed max-w-xl">
+            De la planificación digital a las carillas en paciente real.
+          </p>
+          <div class="flex flex-wrap items-end gap-x-5 gap-y-1 mb-6">
+            <p class="text-4xl font-extrabold text-white">$650.000 <span class="text-base font-semibold text-blue-100">preventa</span></p>
+            <p class="text-blue-100/80 pb-1">Valor normal <span class="line-through">$890.000</span></p>
+          </div>
+          <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-blue-100 mb-8">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary" aria-hidden="true"></span>2 días intensivos</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary" aria-hidden="true"></span>Solo 8 alumnos</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary" aria-hidden="true"></span>Clínica Milenium, Temuco</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary" aria-hidden="true"></span>Fecha por confirmar</li>
+          </ul>
+          <div class="flex flex-wrap gap-4">
+            <a href="https://wa.me/56998447356?text=Hola%2C%20quiero%20reservar%20mi%20cupo%20en%20la%20preventa%20del%20Curso%20Avanzado%20de%20Dise%C3%B1o%20de%20Sonrisa%20Digital" target="_blank" rel="noopener" class="group inline-flex items-center gap-2 bg-white text-primary font-bold px-7 py-3.5 rounded-full shadow-lg shadow-black/25 hover:bg-blue-50 hover:shadow-xl transition-all">
+              Reserva tu cupo
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12l-7.5 7.5M21 12H3"/></svg>
+            </a>
+            <a href={`${import.meta.env.BASE_URL}cursos/curso-avanzado-de-diseno-de-sonrisa-digital`} class="inline-flex items-center gap-2 border border-white/50 bg-white/5 backdrop-blur-sm text-white font-bold px-7 py-3.5 rounded-full hover:bg-white/15 hover:border-white transition-all">
+              Ver programa
+            </a>
+          </div>
+        </div>
+        <div class="hidden lg:flex justify-center">
+          <a href={`${import.meta.env.BASE_URL}cursos/curso-avanzado-de-diseno-de-sonrisa-digital`} class="block w-full max-w-[400px] rounded-3xl overflow-hidden border border-white/15 shadow-2xl shadow-black/50 transition-transform duration-300 hover:-translate-y-1">
+            <img src={`${import.meta.env.BASE_URL}images/afiche-diseno-sonrisa-digital.webp`} alt="Curso Avanzado de Diseño de Sonrisa Digital, 2ª versión — Drs. Pedro Saavedra, Mauricio Bizama y Yuri Adriazola" width="1024" height="1341" class="w-full h-auto" />
+          </a>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="hero-slide col-start-1 row-start-1 grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-16 items-center transition-opacity duration-700 opacity-0 pointer-events-none" data-slide="1" aria-hidden="true">
         <div>
           <span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 backdrop-blur-sm text-white text-xs sm:text-sm font-semibold tracking-wide uppercase px-4 py-1.5 rounded-full mb-6">
             <span class="w-1.5 h-1.5 rounded-full bg-secondary" aria-hidden="true"></span>
@@ -60,8 +100,8 @@ const cursos = cursoDestacado ? [cursoDestacado] : [];
         </div>
       </div>
 
-      <!-- SLIDE 2 · PRE INSCRIPCIÓN 2027 -->
-      <div class="hero-slide col-start-1 row-start-1 grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-16 items-center transition-opacity duration-700 opacity-0 pointer-events-none" data-slide="1" aria-hidden="true">
+      <!-- SLIDE 3 · PRE INSCRIPCIÓN 2027 -->
+      <div class="hero-slide col-start-1 row-start-1 grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-16 items-center transition-opacity duration-700 opacity-0 pointer-events-none" data-slide="2" aria-hidden="true">
         <div>
           <span class="inline-flex items-center gap-2 bg-secondary text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
             <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Pre inscripción abierta
@@ -112,6 +152,7 @@ const cursos = cursoDestacado ? [cursoDestacado] : [];
       <div class="flex gap-2 ml-2">
         <button type="button" class="hero-dot w-10 h-1.5 rounded-full bg-white transition-all duration-300" data-goto="0" aria-label="Ir al slide 1"></button>
         <button type="button" class="hero-dot w-5 h-1.5 rounded-full bg-white/35 transition-all duration-300" data-goto="1" aria-label="Ir al slide 2"></button>
+        <button type="button" class="hero-dot w-5 h-1.5 rounded-full bg-white/35 transition-all duration-300" data-goto="2" aria-label="Ir al slide 3"></button>
       </div>
     </div>
   </section>

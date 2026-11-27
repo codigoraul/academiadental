@@ -131,7 +131,7 @@ const cursoSchema = {
         {acf.objetivo && (
           <div class="bg-white rounded-2xl border border-light p-8 shadow-sm">
             <h2 class="text-xl font-bold text-dark mb-4">Objetivo del curso</h2>
-            <div class="prose prose-sm max-w-none text-gray-600" set:html={toParagraphs(acf.objetivo)} />
+            <div class="contenido-wp text-gray-600 leading-relaxed" set:html={toParagraphs(acf.objetivo)} />
           </div>
         )}
 
@@ -139,7 +139,7 @@ const cursoSchema = {
         {acf.dirigido_a && (
           <div class="bg-white rounded-2xl border border-light p-8 shadow-sm">
             <h2 class="text-xl font-bold text-dark mb-4">A quién va dirigido</h2>
-            <div class="prose prose-sm max-w-none text-gray-600" set:html={toParagraphs(acf.dirigido_a)} />
+            <div class="contenido-wp text-gray-600 leading-relaxed" set:html={toParagraphs(acf.dirigido_a)} />
           </div>
         )}
 
@@ -317,3 +317,16 @@ const cursoSchema = {
   </script>
 
 </Layout>
+
+<style is:global>
+  .contenido-wp > * + * { margin-top: 0.85rem; }
+  .contenido-wp h3 { margin-top: 1.75rem; margin-bottom: -0.25rem; font-size: 1.05rem; font-weight: 700; color: #101B2D; }
+  .contenido-wp > h3:first-child { margin-top: 0; }
+  .contenido-wp strong { color: #101B2D; }
+  .contenido-wp ul { list-style: none; padding-left: 0; }
+  .contenido-wp ul li { position: relative; padding-left: 1.25rem; }
+  .contenido-wp ul li + li { margin-top: 0.4rem; }
+  .contenido-wp ul li::before { content: ''; position: absolute; left: 0.2rem; top: 0.6em; width: 0.4rem; height: 0.4rem; border-radius: 9999px; background: #139FEF; }
+  .contenido-wp a { color: #0059AA; font-weight: 600; text-decoration: underline; }
+  .contenido-wp .destacado { background: #E4EAF1; border-left: 4px solid #0059AA; border-radius: 0.75rem; padding: 1rem 1.25rem; }
+</style>

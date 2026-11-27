@@ -27,8 +27,11 @@ async function ensureFeaturedMedia(posts: any[]): Promise<any[]> {
 // Años de cursos ocultos temporalmente en el sitio (cambio de malla 2027).
 // Para volver a mostrarlos, dejar el arreglo vacío: []
 const ANIOS_OCULTOS = ['2027'];
+// Excepciones: cursos de esos años que sí se muestran (por slug)
+const CURSOS_VISIBLES = ['curso-avanzado-de-diseno-de-sonrisa-digital'];
 
 export function esCursoOculto(curso: any): boolean {
+  if (CURSOS_VISIBLES.includes(curso?.slug)) return false;
   const fecha = String(curso?.acf?.fecha ?? '').trim();
   return ANIOS_OCULTOS.some((anio) => fecha.startsWith(anio));
 }
